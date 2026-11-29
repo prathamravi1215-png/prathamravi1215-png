@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**prathamravi1215-png/prathamravi1215-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Pratham Ravi! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.Tech CSE Core Student at K.R. Mangalam University, Gurugram.
+- Currently learning Python, Linux Shell Scripting, and Git/GitHub.
+- Interested in Full-Stack Development and Artificial Intelligence.
+- Exploring programming and building my technical skills.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, HTML, CSS, JavaScript |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | Problem Solving, Shell Scripting, Markdown |
+
+## Featured Projects
+
+- **CSE103 Lab Projects**
+- Practicing Git workflows, Linux commands, Python programming, and documentation.
+
+## Currently Working On
+
+- Semester 1 lab projects.
+- Improving Python programming skills.
+- Learning Git and GitHub workflows.
+
+## Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/pratham-ravi-4ba89b432/
+- **Location:** Gurugram, Haryana, India

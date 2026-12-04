@@ -18,7 +18,7 @@
 
 ## Featured Projects
 
-- **CSE103 Lab Projects**
+- - [CSE103 Lab — LAB 3](https://github.com/prathamravi1215-png/cse103-lab-LAB3)
 - Practicing Git workflows, Linux commands, Python programming, and documentation.
 
 ## Currently Working On
@@ -30,4 +30,5 @@
 ## Connect With Me
 
 - **LinkedIn:** https://www.linkedin.com/in/pratham-ravi-4ba89b432/
+- **Email:** prathamravi1215@gmail.com
 - **Location:** Gurugram, Haryana, India

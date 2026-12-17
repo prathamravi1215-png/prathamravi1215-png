@@ -5,7 +5,7 @@
 
 - B.Tech CSE Core Student at K.R. Mangalam University, Gurugram.
 - Currently learning Python, Linux Shell Scripting, and Git/GitHub.
-- Interested in Full-Stack Development and Artificial Intelligence.
+- Interested in Backend Development and Linux Systems.
 - Exploring programming and building my technical skills.
 
 ## Technical Skills

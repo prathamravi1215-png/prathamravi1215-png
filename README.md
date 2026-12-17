@@ -19,6 +19,7 @@
 ## Featured Projects
 
 - [CSE103 Lab — LAB 3](https://github.com/prathamravi1215-png/cse103-lab-LAB3)
+- [Github-DeveloperPortfolio](https://prathamravi1215-png.github.io/developer-portfolio)
   Practicing Git workflows, Linux commands, Python programming, and documentation.
 
 ## Currently Working On
